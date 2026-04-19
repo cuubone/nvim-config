@@ -1,0 +1,6 @@
+{"current": "python",
+ "html": ["cd /home/manuel/Documents/web/megaQuery && node main.js"],
+ "java": {},
+ "cpp": ["cd /home/manuel/Documents/cppApps/nobgtk && g++ -std=c++17 test.cpp -o nodos_app `pkg-config --cflags --libs gtkmm-3.0` -pthread",
+ "cd /home/manuel/Documents/cppApps/nobgtk && ./nodos_app"],
+ "python": ["cd /home/manuel/Documents/pythonApps/mega && ./venv/bin/python main.py"]}
